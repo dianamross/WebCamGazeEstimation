@@ -287,8 +287,8 @@ class HomTransform:
          
         const = (SRotG, gaze, SetVal)
         #ESSA TEM QUE MUDAR ACHO o ultimo do array
-        x0 = np.array([self.width/2, self.height/2, 25.0])
-        #x0 = np.array([self.width/2, self.height/2, self.width])
+        #x0 = np.array([self.width/2, self.height/2, 94.0])
+        x0 = np.array([self.width/2, self.height/2, self.width])
         res = opt.least_squares(alignError, x0, args=const)
         print(f"res.optimality = {res.optimality}")
         xopt = res.x
